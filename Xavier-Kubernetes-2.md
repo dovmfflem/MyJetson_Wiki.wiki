@@ -1,4 +1,8 @@
 # Base System 구축하기 2
+* Kubernetes는 Swap 메모리가 있으면 설치 혹은 동작되지 않습니다. 따라서 Swap메모리를 비활성화 시켜야 하는데 이 동작은 재부팅이 되면 다시 Swap메모리가 활성화 되어 재부팅시 다시 실행해야 합니다.
+```
+$sudo swapoff -a
+```
 * Docker에서 런타임을 Nvidia런타임으로 변경한다. 파일의 위치는 /etc/docker/daemon.json 입니다.
 ```
 $sudo vi /etc/docker/daemon.json
