@@ -15,3 +15,12 @@ $sudo vi /etc/docker/daemon.json
 }
 ```
 >추가된 부분은 볼드처리 했습니다. 기본 런타임을 변경하면 모든 Docker 명령어 및 모든 Docker 기반 도구가 GPU에 접근할 수 있게 됩니다.
+
+* 설치된 패키지를 최신버전으로 업데이트 합니다.
+```
+$sudo apt update
+$sudo apt dist-upgrade
+```
+
+* sudo 없이 Docker 명령을 사용하려면 Docker 그룹에 현재 사용자를 추가해야 합니다. (참고:[https://docs.docker.com/install/linux/linux-postinstall/](https://docs.docker.com/install/linux/linux-postinstall/))
+
