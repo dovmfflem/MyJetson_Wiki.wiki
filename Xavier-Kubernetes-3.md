@@ -1,6 +1,6 @@
 # Base System 구축하기 3
 
-##Docker가 잘 설치되었고 GPU를 지원하는지 테스트한다.
+## Docker가 잘 설치되었고 GPU를 지원하는지 테스트한다.
 * CUDA SDK 의 deviceQuery를 사용하여 GPU를 쿼리하는 Docker 이미지를 사용한다.
 ```
 $docker run -it jitteam/devicequery ./deviceQuery
