@@ -7,6 +7,7 @@ $sudo systemctl set-default multi-user.target
 > 이렇게 하면 해당 디바이스는 텍스트모드, CLI(Command Line Interface)로 기본 부팅된다.
 > 만약 되돌리고 싶다면 `graphical.target` 으로 변경하면 된다.
 
+
 * 동작모드를 최대 전력 소비모드로 바꾸고 Fan 모드를 quiet에서 cool로 변경한다. quiet모드일때는 뜨거워질때까지 동작하지 않는데 cool로 해야 계속 시원한 상태로 있는다.
 ```
 $sudo nvpmodel -m 0 -d cool
