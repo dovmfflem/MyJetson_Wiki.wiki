@@ -1,6 +1,6 @@
 # Base System 구축하기 3
 
-* CUDA SDK 의 deviceQuery를 사용하여 GPU를 쿼리하는 Docker 이미지를 사용한다.
+* Docker의 GPU사용을 확인하기 위해 CUDA SDK 의 deviceQuery를 사용하여 GPU를 쿼리하는 Docker 이미지를 사용한다.
 ```
 $docker run -it jitteam/devicequery ./deviceQuery
 ```
