@@ -53,3 +53,4 @@ Device 0: "Xavier"
 deviceQuery, CUDA Driver = CUDART, CUDA Driver Version = 10.0, CUDA Runtime Version = 10.0, NumDevs = 1
 Result = PASS
 ```
+> Result = PASS가 출력되면 정상적으로 셋팅이 되었습니다.
