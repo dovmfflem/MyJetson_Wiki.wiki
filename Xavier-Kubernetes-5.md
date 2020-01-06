@@ -29,7 +29,7 @@ Warning이 발생했다. 관련 내용을 찾아보면 cgroup driver를 systemd�
 ```
 $sudo vi /lib/systemd/system/docker.service
 ```
->> ExecStart=/usr/bindockerd -H fd:// --containerd=/run/containerd/containerd.sock을 아래의 내용으로 바꾼다.
+> ExecStart=/usr/bindockerd -H fd:// --containerd=/run/containerd/containerd.sock을 아래의 내용으로 바꾼다.
 ExecStart=/usr/bin/dockerd --exec-opt native.cgroupdriver=systemd
 수정한 후 docker를 재시작해줍니다
 ```
