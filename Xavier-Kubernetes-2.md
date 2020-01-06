@@ -23,4 +23,9 @@ $sudo apt dist-upgrade
 ```
 
 * sudo 없이 Docker 명령을 사용하려면 Docker 그룹에 현재 사용자를 추가해야 합니다. (참고:[https://docs.docker.com/install/linux/linux-postinstall/](https://docs.docker.com/install/linux/linux-postinstall/))
-
+```
+$sudo groupadd docker
+$sudo usermod -aG docker $USER
+$newgrp docker
+```
+* 이후 재부팅을 하면 Text 모드로 부팅됩니다.
