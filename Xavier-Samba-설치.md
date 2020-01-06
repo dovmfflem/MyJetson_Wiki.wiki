@@ -1,9 +1,9 @@
-*samba 패키지 설치
+* samba 패키지 설치
 ```
 $sudo apt install samba
 ```
 
-*samba 패스워드 설정 - 본인의 계정을 그대로 쓰는 것을 가정합니다.
+* samba 패스워드 설정 - 본인의 계정을 그대로 쓰는 것을 가정합니다.
 ```
 $sudo smbpasswd -a keti
 New SMB password:
