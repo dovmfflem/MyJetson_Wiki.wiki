@@ -1,3 +1,4 @@
+# Base 시스템 구축하기 2
 * Docker에서 런타임을 Nvidia런타임으로 변경한다. 파일의 위치는 /etc/docker/daemon.json 입니다.
 ```
 $sudo vi /etc/docker/daemon.json
