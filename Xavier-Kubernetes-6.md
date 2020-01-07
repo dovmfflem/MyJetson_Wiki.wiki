@@ -1,4 +1,4 @@
-# Base System 구축하기 5
+# Base System 구축하기 6
 
 * worker 노드의 설정은 master노드와 동일하게 하지만 설치가 완료된 후 `kubeadm init`가 아닌 `kubeadm join`을 사용한다는 것에 차이가 있다.
 
