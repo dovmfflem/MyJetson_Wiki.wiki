@@ -18,10 +18,14 @@ $ sudo apt-get update
 $ sudo apt-get install -y kubelet kubeadm kubectl kubernetes-cni
 ```
 
-* `sudo kubeadm init`로 kubenetes를 시작하기 전 docker.service를 enable한다. (하지 않으면 warning 발생)
+* kubenetes를 시작하기 전 docker.service를 enable한다. (하지 않으면 warning 발생)
+> Kubernetes의 master 노드에 pod network 애드온을 설치해주어야 한다. 다음 링크를 보고 원하는 것을 설치하면 된다.
+이 예제에서는 Flannel을 사용할 예정며 `kubeadm init`뒤에 붙은 `--pod-network-cidr`옵션은 Flannel에서 사용하는 플래그다. Ip는 변경가능하다. 설정된 IP는 Flannel 공식 git에 등록된 예제에서 따온 것이다.
+ [https://kubernetes.io/docs/concepts/cluster-administration/addons/](https://kubernetes.io/docs/concepts/cluster-administration/addons/)
 ```
 $sudo systemctl enable docker.service
-$sudo kubeadm init
+$kubeadm init --pod-network-cidr=10.244.0.0/16
+$kubectl apply -f https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
 ```
 > [WARNING IsDockerSystemdCheck]: detected "cgroupfs" as the Docker cgroup driver. The recommended driver is "systemd". Please follow the guide at https://kubernetes.io/docs/setup/cri/
 Warning이 발생했다. 관련 내용을 찾아보면 cgroup driver를 systemd로 교체하면 된다.
